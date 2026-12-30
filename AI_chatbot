@@ -1,0 +1,7 @@
+AI_Chatbot/
+│
+├── app.py
+├── requirements.txt
+├── .env
+├── .gitignore
+└── README.md
